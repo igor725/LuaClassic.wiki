@@ -1,7 +1,5 @@
 # General commands
-To craft, take block from inventory and write `/craft`.
-
-If you don't have enough blocks, you will see recipe instead getting block.
+To craft, take block from inventory and write `/craft`. If you don't have enough blocks, you will see recipe instead getting block.
 
 To drop blocks to other players, use command `/drop [player] [count]`. Blocks, which you hold, will dropped to decided player.
 
