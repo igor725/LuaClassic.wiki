@@ -1,5 +1,5 @@
 # General commands
-To craft, write `/craft` in chat and choose block from inventory. When you decide needed block, write `/craft [count]` to craft needed count of blocks.
+To craft, write `/craft` in chat and choose block from inventory. When you decide needed block, write `/craft <count>` to craft needed count of blocks. If you write `/craft` without count parameter, craft menu will close.
 
 To get recipe, choose needed block and write `/craft info`.
 
