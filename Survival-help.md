@@ -6,7 +6,7 @@ To get recipe, choose needed block and write `/craft info`.
 To drop blocks to other players, use command `/drop [player] [count]`. Blocks, which you hold, will dropped to decided player.
 
 # Pickaxe
-You can use Iron block, Gold block and Double slab instead pickaxe and other tools.
+You can use Iron block, Gold block, Double slab and Bookshelf instead pickaxe and other tools.
 
 # Special commands
 If you have permissions (in test servers, for example), you be able to use commands, described below.
